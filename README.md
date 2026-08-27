@@ -1,12 +1,12 @@
-# VC-Tools
+# vc-tools
 
 [![License](https://img.shields.io/badge/License-BSD%203--clause-green.svg)](./LICENSE)
-[![Release](https://img.shields.io/badge/Release-3.1.1-blue.svg)](https://github.com/vcurdia/VC-Tools/releases/tag/v3.1.1)
+[![Release](https://img.shields.io/badge/Release-3.1.1-blue.svg)](https://github.com/vcurdia/vc-tools/releases/tag/v3.1.1)
 
 Miscellaneous Matlab (R) scripts and functions
 
 These codes are available online at:  
-https://github.com/vcurdia/VC-Tools
+https://github.com/vcurdia/vc-tools
 
 
 ## Requirements
