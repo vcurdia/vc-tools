@@ -1,7 +1,7 @@
 # vc-tools
 
 [![License](https://img.shields.io/badge/License-BSD%203--clause-green.svg)](./LICENSE)
-[![Release](https://img.shields.io/badge/Release-3.1.1-blue.svg)](https://github.com/vcurdia/vc-tools/releases/tag/v3.1.1)
+[![Release](https://img.shields.io/badge/Release-3.3.0-blue.svg)](https://github.com/vcurdia/vc-tools/releases/tag/v3.3.0)
 
 Miscellaneous Matlab (R) scripts and functions
 
