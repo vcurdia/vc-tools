@@ -88,6 +88,7 @@ op.XLabel = [];
 op.XLim = [];
 op.XTick = [];
 op.XTickLabel = [];
+op.XTickLabelRotation = []; % [] = MATLAB auto-rotate; set (e.g. 0) to force angle
 op.YLabel = [];
 op.YLim = [];
 op.YGrid = [];
@@ -227,6 +228,9 @@ for jPlot=1:nPlots
     end
     if ~isempty(op.XTickLabel)
         ax.XTickLabel = op.XTickLabel;
+    end
+    if ~isempty(op.XTickLabelRotation)
+        ax.XTickLabelRotation = op.XTickLabelRotation;
     end
     if ~isempty(op.YLabel)
         ylabel(op.YLabel)
