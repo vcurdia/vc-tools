@@ -1,6 +1,9 @@
-function REE = perfectforesightree(REEend,StateEq,regidx,shocks,varargin)
+function REE = perfectforesightree_old(REEend,StateEq,regidx,shocks,varargin)
 
-% perfectforesightree
+% perfectforesightree_old
+%
+% DEPRECATED (2026-12-17): moved to vc-dsge as perfectforesightree.m,
+% where it is maintained. This frozen copy is kept for reference only.
 %
 % Solve for the REE sequence of matrices in a (possibly) regime switching
 % economy with perfect foresight.
